@@ -1,0 +1,25 @@
+{
+  "name": "react-native-pos-printer",
+  "version": "1.0.0",
+  "description": "React Native library for POS Bluetooth Thermal Printers",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "ios",
+    "android",
+    "bluetooth",
+    "pos",
+    "printer",
+    "escpos",
+    "thermal"
+  ],
+  "author": "Antigravity Agent",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}
